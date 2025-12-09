@@ -1,21 +1,28 @@
 import { BrowserRouter } from "react-router-dom";
-import Navbar from "./components/Layout/Navbar";
+import Sidebar from "./components/Layout/Sidebar";
 import AppRoutes from "./routes";
 import "./App.css"; 
 
 function App() {
   return (
     <BrowserRouter>
-      <div className="d-flex flex-column min-vh-100">
-        <Navbar />
+      <div className="d-flex min-vh-100 bg-light">
+        
+        <Sidebar />
 
-        <main className="container-fluid flex-grow-1">
-          <AppRoutes />
-        </main>
+        <div className="d-flex flex-column flex-grow-1" style={{ maxHeight: "100vh", overflowY: "auto" }}>
+          
+          <main className="container-fluid p-4">
+            <div className="card shadow-sm border-0 p-4 bg-white rounded-3">
+               <AppRoutes />
+            </div>
+          </main>
 
-        <footer className="bg-dark text-light text-center py-3 mt-auto">
-          <small>&copy; 2025 CineWeb Admin</small>
-        </footer>
+          <footer className="mt-auto py-3 text-center text-muted border-top bg-white">
+            <small>&copy; 2025 CineWeb Admin - Sistema de Gestão</small>
+          </footer>
+        </div>
+        
       </div>
     </BrowserRouter>
   );

@@ -1,16 +1,13 @@
 import { Routes, Route } from "react-router-dom";
 
-// Imports de Filmes
 import ListaFilmes from "../pages/Filmes/ListaFilmes";
 import CadastroFilme from "../pages/Filmes/CadastroFilme";
 
-// Imports de Salas (NOVOS)
 import ListaSalas from "../pages/Salas/ListaSalas";
 import CadastroSala from "../pages/Salas/CadastroSala";
 import CadastroSessao from "../pages/Sessoes/CadastroSessao";
 import ListaSessoes from "../pages/Sessoes/ListaSessoes";
 
-// Placeholder de Sessões (Mantenha por enquanto)
 const EmBreve = ({ pagina }: { pagina: string }) => (
     <div className="container text-center mt-5">
         <h3>Módulo de {pagina}</h3>
