@@ -1,0 +1,11 @@
+/* App.css Recomendado */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f8f9fa; /* Um cinza bem claro de fundo padrão */
+}
